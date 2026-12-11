@@ -1,0 +1,361 @@
+{
+  "n_images": 40,
+  "n_objects": {
+    "fork": 20,
+    "scissors": 20
+  },
+  "models": {
+    "yolo26n": {
+      "map50": 0.719,
+      "map50_95": 0.559,
+      "median_ms_inference": 35.3,
+      "per_class": {
+        "fork": {
+          "ap50": 0.438,
+          "ap50_95": 0.263,
+          "at_conf_0.25": {
+            "precision": 1.0,
+            "recall": 0.3,
+            "tp": 6,
+            "fp": 0,
+            "missed": 14
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 0.4,
+            "tp": 8,
+            "fp": 0,
+            "missed": 12,
+            "conf": 0.175
+          },
+          "median_iou_of_matches": 0.812
+        },
+        "scissors": {
+          "ap50": 1.0,
+          "ap50_95": 0.855,
+          "at_conf_0.25": {
+            "precision": 0.952,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 1,
+            "missed": 0
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0,
+            "conf": 0.917
+          },
+          "median_iou_of_matches": 0.921
+        }
+      },
+      "top_guess": {
+        "fork": {
+          "fork": 5,
+          "airplane": 6,
+          "toothbrush": 9
+        },
+        "scissors": {
+          "scissors": 20
+        }
+      }
+    },
+    "yolo26s": {
+      "map50": 1.0,
+      "map50_95": 0.744,
+      "median_ms_inference": 73.3,
+      "per_class": {
+        "fork": {
+          "ap50": 1.0,
+          "ap50_95": 0.652,
+          "at_conf_0.25": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0,
+            "conf": 0.25
+          },
+          "median_iou_of_matches": 0.858
+        },
+        "scissors": {
+          "ap50": 1.0,
+          "ap50_95": 0.836,
+          "at_conf_0.25": {
+            "precision": 0.952,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 1,
+            "missed": 0
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0,
+            "conf": 0.929
+          },
+          "median_iou_of_matches": 0.919
+        }
+      },
+      "top_guess": {
+        "fork": {
+          "fork": 20
+        },
+        "scissors": {
+          "scissors": 20
+        }
+      }
+    },
+    "yolo26m": {
+      "map50": 0.97,
+      "map50_95": 0.732,
+      "median_ms_inference": 194.3,
+      "per_class": {
+        "fork": {
+          "ap50": 0.941,
+          "ap50_95": 0.619,
+          "at_conf_0.25": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "tp": 18,
+            "fp": 0,
+            "missed": 2
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "tp": 19,
+            "fp": 0,
+            "missed": 1,
+            "conf": 0.246
+          },
+          "median_iou_of_matches": 0.859
+        },
+        "scissors": {
+          "ap50": 1.0,
+          "ap50_95": 0.845,
+          "at_conf_0.25": {
+            "precision": 0.8,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 5,
+            "missed": 0
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0,
+            "conf": 0.931
+          },
+          "median_iou_of_matches": 0.92
+        }
+      },
+      "top_guess": {
+        "fork": {
+          "fork": 17,
+          "knife": 1,
+          "scissors": 2
+        },
+        "scissors": {
+          "scissors": 20
+        }
+      }
+    },
+    "yolo11n": {
+      "map50": 0.97,
+      "map50_95": 0.736,
+      "median_ms_inference": 36.7,
+      "per_class": {
+        "fork": {
+          "ap50": 0.941,
+          "ap50_95": 0.619,
+          "at_conf_0.25": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "tp": 19,
+            "fp": 0,
+            "missed": 1
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "tp": 19,
+            "fp": 0,
+            "missed": 1,
+            "conf": 0.25
+          },
+          "median_iou_of_matches": 0.85
+        },
+        "scissors": {
+          "ap50": 1.0,
+          "ap50_95": 0.852,
+          "at_conf_0.25": {
+            "precision": 0.952,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 1,
+            "missed": 0
+          },
+          "best_f1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "tp": 20,
+            "fp": 0,
+            "missed": 0,
+            "conf": 0.87
+          },
+          "median_iou_of_matches": 0.916
+        }
+      },
+      "top_guess": {
+        "fork": {
+          "fork": 18,
+          "scissors": 2
+        },
+        "scissors": {
+          "scissors": 20
+        }
+      }
+    }
+  },
+  "best_model": "yolo26s",
+  "label_margin_vs_best_model": {
+    "fork": {
+      "median_share_of_detection_inside_label": 1.0,
+      "median_label_area_over_detection_area": 1.105
+    },
+    "scissors": {
+      "median_share_of_detection_inside_label": 1.0,
+      "median_label_area_over_detection_area": 1.083
+    }
+  },
+  "misnamed_forks_by_smallest_model": {
+    "model": "yolo26n",
+    "count": 15
+  },
+  "unmatched_confident": {
+    "yolo26n": [
+      {
+        "image": "fork_16",
+        "label": "scissors",
+        "score": 0.375,
+        "box": [
+          116,
+          321,
+          672,
+          413
+        ]
+      }
+    ],
+    "yolo26s": [
+      {
+        "image": "scissors_1",
+        "label": "scissors",
+        "score": 0.38,
+        "box": [
+          0,
+          202,
+          37,
+          320
+        ]
+      }
+    ],
+    "yolo26m": [
+      {
+        "image": "fork_14",
+        "label": "scissors",
+        "score": 0.679,
+        "box": [
+          133,
+          155,
+          750,
+          301
+        ]
+      },
+      {
+        "image": "fork_16",
+        "label": "scissors",
+        "score": 0.54,
+        "box": [
+          121,
+          322,
+          665,
+          413
+        ]
+      },
+      {
+        "image": "scissors_1",
+        "label": "scissors",
+        "score": 0.44,
+        "box": [
+          0,
+          204,
+          36,
+          320
+        ]
+      },
+      {
+        "image": "fork_13",
+        "label": "scissors",
+        "score": 0.37,
+        "box": [
+          229,
+          144,
+          567,
+          512
+        ]
+      },
+      {
+        "image": "fork_7",
+        "label": "scissors",
+        "score": 0.333,
+        "box": [
+          139,
+          198,
+          757,
+          424
+        ]
+      }
+    ],
+    "yolo11n": [
+      {
+        "image": "fork_3",
+        "label": "scissors",
+        "score": 0.451,
+        "box": [
+          86,
+          50,
+          681,
+          413
+        ]
+      }
+    ]
+  },
+  "agreement": {
+    "models": [
+      "yolo26s",
+      "yolo11n"
+    ],
+    "n": 40,
+    "median_iou_between_models": 0.98,
+    "median_iou_yolo26s_vs_label": 0.905
+  },
+  "ultralytics": "8.4.233",
+  "machine": {
+    "cpu": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+    "system": "Windows-11-10.0.26300-SP0"
+  }
+}
